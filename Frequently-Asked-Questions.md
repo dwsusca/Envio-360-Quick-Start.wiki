@@ -5,18 +5,18 @@ This is a document with frequently asked questions you may have throughout your 
 * What format should my data files be in?
   * They should be in a CSV format.
 * What is the Operations Discovery Meeting (ODM)?
- * This meeting gives the Optimization team a chance to learn more about your organization so they can make a more informed recommendation on what portion of your business will be the model division.
+  * This meeting gives the Optimization team a chance to learn more about your organization so they can make a more informed recommendation on what portion of your business will be the model division.
 * Once the Quick Start is done, what comes next?
- * Following the Quick Start is Proof of Concept where your now optimized plan runs over the course of the day and responds to traffic delays and terminal disruptions.
+  * Following the Quick Start is Proof of Concept where your now optimized plan runs over the course of the day and responds to traffic delays and terminal disruptions.
 * When am I able to use the Optimizer?
- * Once your data has been cleaned and normalized, we will be able to create your organization in the Optimizer. Then training can begin, when you will get your credentials for the Optimizer.
+  * Once your data has been cleaned and normalized, we will be able to create your organization in the Optimizer. Then training can begin, when you will get your credentials for the Optimizer.
 * What if I forget my credentials for the Optimizer?
- * Contact the Onboarding Manager and they will relay your credentials to you.
+  * Contact the Onboarding Manager and they will relay your credentials to you.
 * When talking about the Optimizer, what is a division?
- * A division will be a segment of your business that will be used as a model to create an optimized plan. Your division should be about 100 shipments for a days’ worth of shipments, drivers, and equipment.
+  * A division will be a segment of your business that will be used as a model to create an optimized plan. Your division should be about 100 shipments for a days’ worth of shipments, drivers, and equipment.
 * How do I clean my data in the data preparation step of the Quick Start?
- * Your data can be cleaned using the User Interface or in Microsoft Excel.
+  * Your data can be cleaned using the User Interface or in Microsoft Excel.
 * When and how will my Quick Start meetings be scheduled?
- * The Onboarding Manager will schedule your recurring meetings in the initial kickoff call.
+  * The Onboarding Manager will schedule your recurring meetings in the initial kickoff call.
 * What is a model division for your Quick Start?
- * Less than 90% Intermodal Drayage, local moves (0-100 air radius miles), day shifts.
+  * Less than 90% Intermodal Drayage, local moves (0-100 air radius miles), day shifts.
