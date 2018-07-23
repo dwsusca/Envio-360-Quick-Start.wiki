@@ -17,7 +17,7 @@ Locations
 * Do they provide chassis?  
 
 Dispatching  
-*What is your dispatching schedule? (Dayshift and/or Nightshift, hours of operation)
+* What is your dispatching schedule? (Dayshift and/or Nightshift, hours of operation)
 * Do you have any preferences that you use in assigning work? (More work to Owner Operators or Company Drivers)  
 
 Operational  
