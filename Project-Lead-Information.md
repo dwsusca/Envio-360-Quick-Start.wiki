@@ -14,9 +14,9 @@ While this process is going on you may think of functions or features that you w
 
 As the main point of contact for this process you are responsible for attending the meetings and communicating with the Profit Tools Onboarding Manager. It is best to communicate any questions or concerns, that cannot be answered from the provided documents, to the Optimization Project Manager or Customer service as soon as possible. The sooner any issues are addressed the sooner they can be resolved.
 
-David Susca
-Onboarding Manager
-Envio 360, Inc.
-T: (657) 204-2655
-dsusca@envio360.net 
+David Susca  
+Onboarding Manager  
+Envio 360, Inc.  
+T: (657) 204-2655  
+dsusca@envio360.net   
 www.Envio360.net
