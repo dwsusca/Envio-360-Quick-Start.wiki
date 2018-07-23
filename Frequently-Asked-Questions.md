@@ -1,9 +1,9 @@
 This is a document with frequently asked questions you may have throughout your Quick Start. Consult this sheet in the case that it may answer your question. 
 
 * How long does a Quick Start last?
- * 45 days from the day your payment has been received by Profit Tools.
+  * 45 days from the day your payment has been received by Profit Tools.
 * What format should my data files be in?
- * They should be in a CSV format.
+  * They should be in a CSV format.
 * What is the Operations Discovery Meeting (ODM)?
  * This meeting gives the Optimization team a chance to learn more about your organization so they can make a more informed recommendation on what portion of your business will be the model division.
 * Once the Quick Start is done, what comes next?
