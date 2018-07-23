@@ -7,6 +7,7 @@ Initiate – Meet, Greet, and Discover
 
 Prepare – Data Cleansing
 * We help you get your data into a working format to create a normalized data set by cleaning the data for you
+
 Train – Using the tool yourself
 * We demonstrate how to read and interact with the planning board and help you to become familiar with operating the tool
 * Before the Optimizer dispatches for you, we train you to understand the manual portion of the tool which also trains you on navigating the product
