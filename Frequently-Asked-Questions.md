@@ -18,3 +18,5 @@ This is a document with frequently asked questions you may have throughout your 
   * The Onboarding Manager will schedule your recurring meetings in the initial kickoff call.
 * What is a model division for your Quick Start?
   * Less than 90% Intermodal Drayage, local moves (0-100 air radius miles), day shifts.
+* How will the Optimizer and my TMS communicate?
+  * 
