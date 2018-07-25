@@ -14,8 +14,6 @@ This is a document with frequently asked questions you may have throughout your 
   * Contact the Onboarding Manager and they will relay your credentials to you.
 * When talking about the Optimizer, what is a division?
   * A division will be a segment of your business that will be used as a model to create an optimized plan. Your division should be about 100 shipments for a days’ worth of shipments, drivers, and equipment.
-* How do I clean my data in the data preparation step of the Quick Start?
-  * Your data can be cleaned using the User Interface or in Microsoft Excel.
 * When and how will my Quick Start meetings be scheduled?
   * The Onboarding Manager will schedule your recurring meetings in the initial kickoff call.
 * What is a model division for your Quick Start?
