@@ -8,6 +8,6 @@ This is an **ugly sidebar** with custom ordering (without numbers!)
 
 
 <details><summary>This is a collapsible link </summary>
-Hello there! [Google](google.com) Well... almost
+Hello there! [Google](https://www.google.com/) Well... almost
 </details>
 
