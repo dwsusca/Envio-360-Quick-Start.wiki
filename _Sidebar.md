@@ -1,5 +1,5 @@
 [[https://github.com/dwsusca/Envio-360-Quick-Start/blob/master/envio_crop.png]]
-This is an ugly sidebar with custom ordering (without numbers!)
+This is an **ugly sidebar** with custom ordering (without numbers!)
 
 [Home](https://github.com/dwsusca/Envio-360-Quick-Start/wiki)
 + [Getting Started](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/1.-Getting-Started)
