@@ -9,9 +9,9 @@ This is an **ugly sidebar** with custom ordering (without numbers!)
 
 <details><summary>
 
-[This is a weird collapsible link to Home](https://github.com/dwsusca/Envio-360-Quick-Start/wiki)
+[This is a collapsible link to Home](https://github.com/dwsusca/Envio-360-Quick-Start/wiki)
  </summary>
 
-Hello there! [This is a link to Google](https://www.google.com/)
++ Hello there! [This is a link to Google](https://www.google.com/)
 </details>
 
