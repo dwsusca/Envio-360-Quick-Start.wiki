@@ -11,7 +11,7 @@ You can navigate to the page you are looking for from the [Quick Start Workflow]
 * See the optimizer in action with your shipment data. Our experts will work with you to extract and load data from your
 operation
 * Evaluate plans the optimizer automatically produces
-* Try the "what if" capabilities on real-world scenarios (adding a drop yard, using night drivers deploying more chassis
+* Try the "what if" capabilities on real-world scenarios (adding a drop yard, using night drivers deploying more chassis)
 
 **Proof of Concept**
 
