@@ -7,7 +7,11 @@ This is an **ugly sidebar** with custom ordering (without numbers!)
 + [<ThirdPageName>](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/<ThirdPageName>)
 
 
-<details><summary>This is a collapsible link </summary>
-Hello there! [Google](https://www.google.com/) Well... almost
+<details><summary>
+
+[This is a weird collapsible link to Home](https://github.com/dwsusca/Envio-360-Quick-Start/wiki)
+ </summary>
+
+Hello there! [This is a link to Google](https://www.google.com/)
 </details>
 
