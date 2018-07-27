@@ -15,7 +15,7 @@ operation
 
 **Proof of Concept**
 
-* Create a real-time parallel test of the optimizer's plan as it unfolds over a day
+* With a higher refresh rate, you can create a near real-time parallel test of the optimizer's plan as it unfolds over a day
 * Watch the optimizer respond to: real world traffic delays, terminal disruptions and equipment diversion, customer
 detention and equipment breakdowns
 * Enable a live data feed from your TMS to the optimizer to evaluate multiple days activity
@@ -23,12 +23,12 @@ detention and equipment breakdowns
 **Optimization Blueprint**
 
 * Develop a comprehensive implementation plan for achieving Optimization live in your organization
-* Optionally create clans for leveraging other aspects of Envio 360's technology suite that can work in conjunction with
+* Optionally create plans for leveraging other aspects of Envio 360's technology suite that can work in conjunction with
 Optimization, including driver applications and instant POD
 
 **Implementation**
 
 * Finalize the implementation plan and configuration
 * Perform systems integration steps necessary if you are using a TMS not already integrated
-* Train your project team to ensure they are comfortable using Optimization and related Envio 360 solutions
+* Training your project team to ensure they are comfortable using the Optimizer and related Envio 360 solutions
 * Go-live and ongoing support
