@@ -26,6 +26,8 @@ This is a document with frequently asked questions you may have throughout your 
   * A division will be a segment of your business that will be used as a model to create an optimized plan. Your division should be about 100 shipments for a days’ worth of shipments, drivers, and equipment.
 * **What is a model division for your Quick Start?**
   * Less than 90% Intermodal Drayage, local moves (0-100 air radius miles), day shifts.
+* **What is the Optimizer definition of a plan?**
+  * When the Optimizer is displaying a plan, the user is looking at a single division/terminal containing shipments and drivers that were loaded in by the user. The plan represents a dispatching scenario that has been created by the user.
 
 ### 3rd Party Integrations
 
