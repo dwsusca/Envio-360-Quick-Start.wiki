@@ -2,9 +2,11 @@
 
 This is a reference for customers making use of the first Drayage Optimization Platform solution by [Envio](https://envio360.com/). 
 
-* ((This has to be updated once we have the new navigation bar)) You can navigate to the page you are looking for, for example the [Quick Start Workflow](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/2.-Quick-Start-Workflow) or from the page list on the right hand side of the page, above the Envio 360 logo.
+_* ((This has to be updated once we have the new navigation bar)) You can navigate to the page you are looking for, for example the [Quick Start Workflow](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/2.-Quick-Start-Workflow) or from the page list on the right hand side of the page, above the Envio 360 logo._
 
-Below are the definitions of the four engagement services of the Optimization. This reference can be used to answer questions, learn more about what to expect, and prepare for meetings. 
+The Optimization process contains four engagement services which are listed below. This reference can be used to answer questions, learn more about what to expect, and prepare for meetings. 
+
+![Optimization Process image](https://github.com/dwsusca/Envio-360-Quick-Start/blob/master/Capture.PNG "Optimization Process image")
 
 **Quick Start**
 
@@ -33,4 +35,3 @@ Optimization, including driver applications and instant POD
 * Go-live and ongoing support
 
 
-![Optimization Process image](https://github.com/dwsusca/Envio-360-Quick-Start/blob/master/Capture.PNG "Optimization Process image")
