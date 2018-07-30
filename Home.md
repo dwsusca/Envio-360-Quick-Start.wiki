@@ -6,7 +6,7 @@ _* ((This has to be updated once we have the new navigation bar)) You can naviga
 
 The Optimization process contains four engagement services which are listed below. This reference can be used to answer questions, learn more about what to expect, and prepare for meetings. 
 
-![Optimization Process image](https://github.com/dwsusca/Envio-360-Quick-Start/blob/master/Capture.PNG "Optimization Process image")
+![Optimization Process image](https://github.com/dwsusca/Envio-360-Quick-Start/blob/master/Capturefull.PNG "Optimization Process image")
 
 **Quick Start**
 
