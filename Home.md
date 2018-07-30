@@ -35,4 +35,4 @@ Optimization, including driver applications and instant POD
 * Training your project team to ensure they are comfortable using the Optimizer and related Envio 360 solutions
 * Go-live and ongoing support
 
-![Optimization Process image](Envio-360-Quick-Start/Capture.PNG "Optimization Process image")
+![Optimization Process image](https://github.com/dwsusca/Envio-360-Quick-Start/Capture.PNG "Optimization Process image")
