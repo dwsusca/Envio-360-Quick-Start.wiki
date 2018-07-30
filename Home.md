@@ -17,8 +17,7 @@ The Optimization process contains four engagement services which are listed belo
 **Proof of Concept**
 
 * By increasing the refresh rate of your shipment data, now you can create a near real-time parallel test of the optimized plan as it unfolds over the course of a full day
-* Watch the optimizer respond to: real world traffic delays, terminal disruptions, equipment diversions, driver 
-detention and equipment breakdowns
+* Observe the decisions that the Optimizer makes and evaluate if they make sense for your operation or not
 * Enable a live data feed from your TMS to the optimizer to evaluate multiple days activity
 
 **Optimization Blueprint**
