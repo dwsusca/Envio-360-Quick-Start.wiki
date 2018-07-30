@@ -4,7 +4,7 @@ This is a reference for customers making use of the Intermodal Optimization solu
 
 *You can navigate to the page you are looking for, for example the [Quick Start Workflow](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/2.-Quick-Start-Workflow) or from the page list on the right hand side of the page, above the Envio 360 logo.
 
-The Quick Start is the first onboarding process of four in what Envio is calling Optimization. This reference can be used to answer questions, learn more about what to expect, and prepare for meetings. 
+The Quick Start is the first engagement service of four in what Envio is calling Optimization. This reference can be used to answer questions, learn more about what to expect, and prepare for meetings. 
 
 Below are the definitions of the four processes.
 
