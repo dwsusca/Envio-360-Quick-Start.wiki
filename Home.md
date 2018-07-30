@@ -17,7 +17,7 @@ operation
 
 **Proof of Concept**
 
-* By increasing the refresh rate of your shipment data, now you can create a near real-time parallel test of the optimized plan as it unfolds over a day
+* By increasing the refresh rate of your shipment data, now you can create a near real-time parallel test of the optimized plan as it unfolds over the course of a full day
 * Watch the optimizer respond to: real world traffic delays, terminal disruptions and equipment diversion, customer
 detention and equipment breakdowns
 * Enable a live data feed from your TMS to the optimizer to evaluate multiple days activity
