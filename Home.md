@@ -34,3 +34,5 @@ Optimization, including driver applications and instant POD
 * Perform systems integration steps necessary if you are using a TMS not already integrated
 * Training your project team to ensure they are comfortable using the Optimizer and related Envio 360 solutions
 * Go-live and ongoing support
+
+![Optimization Process image](Envio-360-Quick-Start/Capture.PNG "Optimization Process image")
