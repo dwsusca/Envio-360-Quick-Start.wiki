@@ -2,7 +2,8 @@
 
 This is a reference for customers making use of the first Drayage Optimization Platform solution by [Envio](https://envio360.com/). 
 
-_* ((This has to be updated once we have the new navigation bar)) You can navigate to the page you are looking for, for example the [Quick Start Workflow](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/2.-Quick-Start-Workflow) or from the page list on the right hand side of the page, above the Envio 360 logo._
+_* ((This has to be updated once we have the new navigation bar)) You can navigate to the page you are looking for, for example the [Quick Start Workflow](https://github.com/dwsusca/Envio-360-Quick-Start/wiki/2.-Quick-Start-Workflow) or from the page list on the right hand side of the page, above the Envio 360 logo._ 
+ 
 
 The Optimization process contains four engagement services which are listed below. This reference can be used to answer questions, learn more about what to expect, and prepare for meetings. 
 
@@ -17,14 +18,13 @@ The Optimization process contains four engagement services which are listed belo
 **Proof of Concept**
 
 * By increasing the refresh rate of your shipment data, now you can create a near real-time parallel test of the optimized plan as it unfolds over the course of a full day
-* Observe the decisions that the Optimizer makes and evaluate if they make sense for your operation or not
-* Enable a live data feed from your TMS to the optimizer to evaluate multiple days activity
+* Observe the decisions that the Optimizer makes and evaluate if they make sense for your operation
+* Enable a live shipment refresh from your TMS to optimize and evaluate over multiple days of activity
 
 **Optimization Blueprint**
 
-* Develop a comprehensive implementation plan for achieving Optimization live in your organization
-* Optionally create plans for leveraging other aspects of Envio 360's technology suite that can work in conjunction with
-Optimization, including driver applications and instant POD
+* Develop a comprehensive implementation plan for achieving Optimization live for your organization
+* Define additional plans for leveraging other aspects of Envio 360's technology suite that may work in conjunction with Optimization, including driver applications and instant POD
 
 **Implementation**
 
@@ -32,5 +32,3 @@ Optimization, including driver applications and instant POD
 * Perform systems integration steps necessary if you are using a TMS not already integrated
 * Training your project team to ensure they are comfortable using the Optimizer and related Envio 360 solutions
 * Go-live and ongoing support
-
-
